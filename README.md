@@ -32,3 +32,5 @@ The input supports up to 2,000 rows and 512 KiB. Amounts are positive whole cent
 The four rules add points for an amount at least triple the typical value, repeated attempts, a new payee, or an amount of at least $500. A score at or above the selected threshold goes to review. Precision is the confirmed exception share of routed reviews. Recall is the routed share of all labeled exceptions. A ratio with no denominator is undefined.
 
 The first 240 fictional transactions form a calibration cohort and the last 160 form a held-out cohort. Their labels are generated before features and overlap both classes. The rule weights are fixed, and changing a threshold does not fit or alter the sample. These results illustrate review tradeoffs on fictional data.
+
+[Engineering walkthrough](ENGINEERING.md) covers a reproducible comparison, the expected evidence, and the model boundary.
